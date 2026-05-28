@@ -1,0 +1,48 @@
+# Laravel (Backend)
+/backend/vendor/
+/backend/node_modules/
+/backend/.env
+/backend/.env.backup
+/backend/.env.production
+/backend/.phpunit.result.cache
+/backend/Homestead.json
+/backend/Homestead.yaml
+/backend/auth.json
+/backend/npm-debug.log
+/backend/yarn-error.log
+/backend/.idea
+/backend/.vscode
+/backend/.DS_Store
+/backend/storage/*.key
+/backend/storage/logs/*.log
+/backend/storage/framework/cache/*
+/backend/storage/framework/sessions/*
+/backend/storage/framework/testing/*
+/backend/storage/framework/views/*
+/backend/bootstrap/cache/*
+/backend/public/storage
+/backend/public/hot
+
+# Flutter (Frontend)
+/flutter_dishes/.dart_tool/
+/flutter_dishes/.flutter-plugins
+/flutter_dishes/.flutter-plugins-dependencies
+/flutter_dishes/.packages
+/flutter_dishes/.pub-cache/
+/flutter_dishes/.pub/
+/flutter_dishes/build/
+/flutter_dishes/pubspec.lock
+
+# IDE
+.idea/
+.vscode/
+*.iml
+*.ipr
+*.iws
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
